@@ -1,0 +1,24 @@
+[
+  {
+    "id": 1,
+    "title": "Producto 1 Update",
+    "description": "lorem ipsum",
+    "code": "123412123",
+    "price": 100,
+    "status": true,
+    "stock": 4,
+    "category": "hogar",
+    "thumbnails": "https://"
+  },
+  {
+    "id": 3,
+    "title": "Producto 4",
+    "description": "lorem ipsum",
+    "code": "55555555",
+    "price": 100,
+    "status": false,
+    "stock": 5,
+    "category": "hogar",
+    "thumbnails": "https://"
+  }
+]
